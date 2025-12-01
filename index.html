@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <!-- Basic meta tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+
+    <!-- SED META TAGS -->
+    <title>QUANSAH JOHN - FrontEnd Software Engineer</title>
+    <meta
+      name="description"
+      content="QUANSAH JOHN - FrontEnd Software Engineer specializing in scalable web application and enterprise solution. Expert in Java script, HTML and Css"
+    />
+    <meta
+      name="keywords"
+      content="Software engineer, frontend developer, web development, "
+    />
+    <meta name="author" content="QUANSAH JOHN" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- OPEN GRAPH META TAGS -->
+    <meta
+      property="og:title"
+      content="QUANSAH JOHN - Frontend Software Engineer"
+    />
+    <meta
+      property="0g:description"
+      content="Building scalable web application and cloud solution with modern technologies"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://Jcoder.com" />
+    <meta property="og:image" content="Jcoders-Portfolio" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- -- X (FORMERLY TWITTER) CARD META TAGS -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="QUANSAH JOHN - FrontEnd Software Engineer"
+    />
+    <meta
+      name="twitter:description"
+      content="Building scalable web application and cloud solution with modern technologies"
+    />
+    <meta name="twitter:image" content="https://link-to-your-image" />
+    <meta
+      name="twitter:image:alt"
+      content="QUANSAH JOHN - Professional Headshot"
+    />
+    <meta name="twitter:site" content="type-your -twitter-account-name" />
+    <meta name="twitter:creator" content="type-your -twitter-account-name" />
+
+    <!-- FAVICON -->
+    <!-- --SVG favicon for modern browsers ---->
+    <link rel="icon" ref="favicon.svg" type="image/svg+xml" />
+    <!-- ICO fallback for older browsers -->
+    <link
+      rel="shortcut icon"
+      href="favicon.ico"
+      type="image/x-icon"
+      sizes="32x32"
+    />
+    <!-- Apple Touch Icon for iso -->
+    <link
+      rel="shortcut icon"
+      href="/apple-touch-icon.png"
+      type="image/x-icon"
+    />
+    <!-- Android Chrome -->
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- STYLESHEETS -->
+    <link rel="stylesheet" href="CSS/Style.css" />
+
+    <!-- PRELOAD CRITICAL RESOURCES -->
+    <link rel="preload" href="https://link-fonts" as="style" />
+    <link
+      rel="preload"
+      href="https://link-fonts-form-google"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- LOADING SPINNER -->
+    <!-- #loading-spinner.loading-spinner>.spinner -->
+    <div id="loading-spinner" class="loading-spinner">
+      <div class="spinner"></div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <!-- nav#navbar.navbar>.nav-container> -->
+    <nav id="navbar" class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo"><a href="#home">QUANSAH JOHN</a></div>
+        <!-- #nav-menu.nav-menu>ul.nav-list>(li.nav-item>a.nav-link)*5 -->
+        <div id="nav-menu" class="nav-menu">
+          <ul class="nav-list">
+            <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+            <li class="nav-item">
+              <a href="#about" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="#projects" class="nav-link">Project</a>
+            </li>
+            <li class="nav-item">
+              <a href="#experience" class="nav-link">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="nav-link">Contact</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- .nav-controls>(button.theme-toggle#theme-toggle[aria-lable="Toggle dark
+        mode"]>span.theme-icon{🌙})+button.hamburger#humburger[aria-lable="Toggle
+        mobile menu"]>span.hamburger-line*3 -->
+
+        <div class="nav-controls">
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle dark mode"
+          >
+            <span class="theme-icon">🌙</span></button
+          ><button
+            class="hamburger"
+            id="humburger"
+            aria-label="Toggle mobile menu"
+          >
+            <span class="hamburger-line"></span
+            ><span class="hamburger-line"></span
+            ><span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <!-- HERO SECTION  -->
+      <section id="home" class="hero">
+        <!-- .hero-background>.gradient-overlay+#particles-container.particles-container -->
+        <div class="hero-backgroud">
+          <div class="gradient-overlay"></div>
+          <div id="particles-container" class="particles-container"></div>
+        </div>
+
+        <!-- .hero-content>.hero-text+.hero-scroll -->
+        <div class="hero-content">
+          <div class="hero-text">
+            <!-- h1>span.hero-name{QUANSAH JOHN}+span.hero-subtitle{FrontEnd Software Engineer} -->
+            <h1>
+              <span class="hero-name">QUANSAH JOHN </span
+              ><span class="hero-subtitle">FrontEnd Software Engineer</span>
+            </h1>
+
+            <!-- p.hero-tagline -->
+            <p class="hero-tagline">
+              Building scalable solution for Africa's digital transform
+            </p>
+            <!-- .hero-buttons>a.btn.btn-primary+a.btn.btn.secondary -->
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary">View My Work</a
+              ><a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+          </div>
+          <div class="hero-scroll"></div>
+          <!-- .scroll-indicator>span{scroll to explore}+.scroll-arrow -->
+          <div class="scroll-indicator">
+            <span>scroll to explore</span>
+            <div class="scroll-arrow"></div>
+          </div>
+          <!-- h2.section-title{About Me} -->
+          <h2 class="section-title">About Me</h2>
+
+          <!-- .about-content>.about-image+.about-text -->
+          <div class="about-content">
+            <div class="about-image">
+              <!-- .image-wrapper>img+.image-overlay -->
+              <div class="image-wrapper">
+                <img
+                  src="./resource/Images/20251012_125354.jpg"
+                  alt="QUANSAH JOHN - Professional Headshot"
+                />
+                <div class="image-overlay"></div>
+              </div>
+            </div>
+            <div class="about-text">
+              <!-- Write a bio of about 50 words each for 4 paragraph -->
+              <div class="about-bio">
+                <p>
+                  I am a dedicared FrondEnd Developer with a strong paasion for
+                  creating clean, mordern, and reposive user interfaces.I enjoy
+                  transforming ideas into visually appealing and interactive
+                  digital experience that feel intuitive and engaging. With
+                  every project, I aim to blend creativity with functionality to
+                  deliver smooth and enjoyable user journeys
+                </p>
+                <p>
+                  I work confidently with HTML, CSS, JavaScript and mordern
+                  frmworks, and I'm constanly exploring new tools and best
+                  practice to stay updated in the fast-evolving world of
+                  frontend development. Learning and improving my craft
+                  motivates me every day.
+                </p>
+                <p>
+                  Beyond coding, I love solving problems, experimenting with
+                  design concepts, and building projects that challenge my
+                  skills. My goal is to create meaningful digital experiences
+                  that not only look good but also perform seamlessly across all
+                  devices.
+                </p>
+              </div>
+
+              <!-- .about-skills>h1{Tecnical Skills}+.skills-grid>(.skills-item>(.skills-header>span.skills-name+span.skill-percentage)+skills-bar>.skill-skill-progress[data-width="92%"])*6 -->
+              <div class="about-skill">
+                <h1>Tecnical Skills</h1>
+                <div class="skill-grid">
+                  <div class="skill-item">
+                    <div class="skill-header">
+                      <span class="skill-name">HTML 5 </span
+                      ><span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-width="95%"></div>
+                    </div>
+                  </div>
+                  <div class="skill-item">
+                    <div class="skill-header">
+                      <span class="skill-name">CSS </span
+                      ><span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-width="90%"></div>
+                    </div>
+                  </div>
+                  <div class="skill-item">
+                    <div class="skill-header">
+                      <span class="skill-name">JAVA SCRIPT </span
+                      ><span class="skill-percentage"> 60% </span>
+                    </div>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-width="60%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <!-- section#projects.projects>.container -->
+      <section id="projects" class="projects">
+        <div class="container">
+          <!--h2.section-title[Featured
+           Projects]+.projects-filter>button.filter-btn.active[data-filter="all"]+(button.filter-btn[data-filter=fintech]{FinTech})*4 -->
+          <h2 class="section-title"></h2>
+          <div class="projects-filter">
+            <button class="filter-btn active" data-filter="all">All</button
+            ><button class="filter-btn" data-filter="fintech">FinTech</button
+            ><button class="filter-btn" data-filter="fintech">HealthTech</button
+            ><button class="filter-btn" data-filter="fintech">EdTech</button
+            ><button class="filter-btn" data-filter="fintech">AgriTech</button>
+          </div>
+        </div>
+
+        <!-- Project 1: Mobile Money Platform -->
+        <!-- .project-card[data-category="fintech"]>.project-image+.project-content -->
+        <div class="project-card" data-category="fintech">
+          <div class="project-image">
+            <!-- img+.project-overlay>.project-links>(a.project-link>span{live Demo})+a.project-link{Github} -->
+            <img
+              src="resource/Images/cc0c027ecf57ebdfe1d51aa4a2dd5093bb7d00e7-2400x2400.png"
+              alt="Mobile Money Project"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <div class="project-links">
+                <a
+                  href=""
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><span>live Demo</span></a
+                ><a
+                  href="#"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Github</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <!-- h3.project-title{Mobile Money Platform}+(p.project-discription>lorem32)+.project-tech>(span.tech-tag)*6 -->
+            <h3 class="project-title">Mobile Money Platform</h3>
+            <p class="project-discription">
+             <ul class="timeline-details">
+              This project proves my ability to deliver secure, high-performance financial technology (FinTech) solutions.
+             
+                <li>
+                  Scurity and Trust: Implementing robust encryption, fraud prevention, and regulatory compliance (KYC/AML) for sensitive financial data.
+                </li>
+                <li>
+                  Performance Optimization: Implementing techniques to ensure near-instantaneous load times and smoth animations, critical for a high-frequency mobile application. 
+                </li>
+              </ul> 
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Redis</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">AWS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Experence Section -->
+      <!-- section#experience.experence>.container>h1.section-tittle{Experince &amp; Education} -->
+      <section id="experience" class="experence">
+        <div class="container">
+          <h1 class="section-tittle">Experince &amp; Education</h1>
+          <div class="timeline">
+            <!-- Experience Item -->
+            <!-- (.timeline-item[data-type="experience"]>.timeline-marker+(.timeline-content>(.timeline-header>h3.timeline-title{FrondEnd Developer}+span.timeline-company{MFS Africa}+span.timeline-date{2022 - Present})+.timeline-locatio{Accra, Ghana}ul.timeline-details>(li>lorem15)*5))*5 -->
+             
+            <div class="timeline-item" data-type="experience">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h3 class="timeline-title">FrondEnd Developer</h3>
+                  <span class="timeline-company">MFS Africa</span
+                  ><span class="timeline-date">2022 - Present</span>
+                </div>
+                <div class="timeline-location">Accra, Ghana</div>
+                <ul class="timeline-details">
+                  <li>
+                    Engineered fully responsive, mobile-first layouts using sematic HTML 5 and advance CSS Grid and Flexbox techniques, achieving pixel-perfect replication of design mockups across all major viewports.
+                  </li>
+                  <li>
+                    Developed interactive feature and form validationusing Vanilla JavaScript (ES6+) to enhace user engagement and improve data integrity without relying on external libraries.
+                  </li>
+                  <li>
+                    Optimized site performance by implementing efficient DOM manipulation strategies and asynchronous JavaScript, resulting in a 25% faster initial load time validate by lighthouse audit.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="timeline-item" data-type="experience">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h3 class="timeline-title">FrondEnd Developer</h3>
+                  <span class="timeline-company">MFS Africa</span
+                  ><span class="timeline-date">2022 - Present</span>
+                </div>
+                <div class="timeline-location">Accra, Ghana</div>
+                <ul class="timeline-details">
+                  <li>
+                    Create a reuseable, component-based stylling archecture utilizing SASS/LESS preprocessors to maintain scalable and manageable codebase for large projects.
+                  </li>
+                  <li>
+                    Integrated third-party APIs using fetch() or XMLHttpRequest and pure JavaScript to dynamically display and filter complex data on the client side.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="timeline-item" data-type="experience">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h3 class="timeline-title">FrondEnd Developer</h3>
+                  <span class="timeline-company">MFS Africa</span
+                  ><span class="timeline-date">2022 - Present</span>
+                </div>
+                <div class="timeline-location">Accra, Ghana</div>
+                <ul class="timeline-details">
+                  <li>
+                    Coding Bootcamp:
+                    Rigorous training (400+ hours) in React, TypeScript and mordern CSS framworks. Specialization in creatingmodular, reusable UI components.
+                  </li>
+                  <li>
+                    Specialized Certificate:
+                    Core skills like deep proficiency in Vanilla JavaScript (ES6+), HTML5 and CSS3 (Grid and Flexbox), and integrating with GraphQL APIs. 
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <!-- sect#contact.contact>container>h2.section-title{Get In Touch}+.contact-content -->
+      <section id="contact" class="contact">
+        <container>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="contact-content">
+            <!-- .contact-info+.contact-form -->
+            <div class="contact-info">
+              <!-- h3{Let's Built Together}+(p>lorem36)+.contact-detaitl -->
+              <h3>Let's Built Together</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa
+                excepturi, perferendis tenetur dolorum pariatur consequuntur
+                odio impedit suscipit asperiores nam possimus iusto. Enim
+                quibusdam eligendi fugit magni ut excepturi, necessitatibus et
+                aspernatur deserunt vitae ex doloribus!
+              </p>
+              <div class="contact-detaitl">
+                <!-- (.contact-item>span.contact-item{📧}+span.contact-text{johnimbomah10@gmail.com})*4 -->
+                <div class="contact-item">
+                  <span class="contact-item">📧</span
+                  ><span class="contact-text">johnimbomah10@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-item">📱</span
+                  ><span class="contact-text">+233 59 523 0245</span>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-item">📍</span
+                  ><span class="contact-text"
+                    >Accra, Ghana (Remote Availiable)</span
+                  >
+                </div>
+                <div class="contact-item">
+                  <span class="contact-item">⏱️</span
+                  ><span class="contact-text">Response within 24 hours</span>
+                </div>
+              </div>
+            </div>
+            <div class="contact-form">
+              <!-- form.contact-form-offline#contact-form-offline>h3{Send Message}+(.form-group>label[for=""]{Text Here *}+input[required])*4+(.form-group>label[for=""]{Message *}+textarea#message.message{rows="5" required="" placeholder="Tell me about your project, timeline, and how I can help....."})+button.btn.btn-primary[type="submit"]{Send Message} -->
+              <form
+                action="#"
+                class="contact-form-offline"
+                id="contact-form-offline"
+              >
+                <h3>Send Message</h3>
+                <div class="form-group">
+                  <label for="name">Full Name *</label
+                  ><input
+                    type="text"
+                    required="required"
+                    name="name"
+                    id="name"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="">Email Address *</label
+                  ><input
+                    type="email"
+                    required="required"
+                    name="email"
+                    id="email"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="">Company/Organization *</label
+                  ><input
+                    type="text"
+                    required="required"
+                    name="company"
+                    id="company"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="">Subject *</label
+                  ><input
+                    type="text"
+                    required="required"
+                    name="subject"
+                    id="subject"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="">Message *</label
+                  ><textarea
+                    name=""
+                    id="message"
+                    class="message"
+                    itemid="message"
+                    rows="5"
+                    required
+                    placeholder="Tell me about your project, timeline, and how I can help....."
+                  ></textarea>
+                </div>
+                <button class="btn btn-primary" type="submit">
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </container>
+      </section>
+    </main>
+    <!-- FOOTER -->
+    <!-- footer.footer>container>.footer-content>.footer-social+.footer-info -->
+    <footer class="footer">
+      <container>
+        <div class="footer-content">
+          <div class="footer-social">
+            <!-- (a.social-link[href="#" target="_blank" rel="noopener noreferrer" aria-lable="Github"]>span.social-icon{🥷})*3 -->
+            <a
+              href="#"
+              class="social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-lable="Github"
+              ><span class="social-icon">🥷</span></a
+            ><a
+              href="#"
+              class="social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-lable="Github"
+              ><span class="social-icon">📧</span></a
+            ><a
+              href="#"
+              class="social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-lable="Github"
+              ><span class="social-icon">🐦</span></a
+            >
+          </div>
+          <div class="footer-info">
+            <p>&copy; 2025 JOHN QUANSAH All rights reserved.</p>
+            <p>Build with 💌 in Accra, Ghana</p>
+          </div>
+        </div>
+      </container>
+    </footer>
+
+    <!-- BACK TO THE TOP BUTTON -->
+    <!-- button.back-to-top#back-to-top[aria-lable="Back to top"]>span.back-to-top-icon -->
+    <button class="back-to-top" id="back-to-top" aria-lable="Back to top">
+      <span class="back-to-top-icon"></span>
+    </button>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
